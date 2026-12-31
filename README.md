@@ -46,10 +46,10 @@ All audio analysis, wavetable extraction, sinusoidal-transient-noise (STN) decom
 
 | Platform | Installer (`v1.0.0`) | Size | SHA-256 |
 |---|---|---|---|
-| **macOS Apple Silicon (`ARM64`)** | [`SerumForge_1.0.0_macOS_ARM64.pkg`](https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_macOS_ARM64.pkg) | `3.7 MB` | `5f65b0e283e8a7238d5fbd3189041d8eafc03cc165085fbb2b1a3f48662acb9a` |
-| **macOS Intel (`x86_64`)** | [`SerumForge_1.0.0_macOS_Intel.pkg`](https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_macOS_Intel.pkg) | `3.9 MB` | `dbb302d21fd2c81c2f77c18866aed931e9aa5ca1e9d3c4ae70322f643b1c0502` |
-| **Windows 64-bit (`x64`)** | [`SerumForge_1.0.0_Windows_x64_Setup.exe`](https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_Windows_x64_Setup.exe) | `2.5 MB` | `0a35bf575313e3d06c1c628f97988ebb0ddf8e5153711ff857ff396d18e1bb6c` |
-| **Windows ARM64 (`arm64`)** | [`SerumForge_1.0.0_Windows_ARM64_Setup.exe`](https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_Windows_ARM64_Setup.exe) | `1.9 MB` | `2cc66f09b0832c0be2f885db503abd5e5b07c10bd567377aa3f1759344f9af92` |
+| **macOS Apple Silicon (`ARM64`)** | [`SerumForge_1.0.0_macOS_ARM64.pkg`](https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_macOS_ARM64.pkg) | `3.7 MB` | `6780c211aba42cc65f7277338eb92fbb58d1eaa18a12a8d994726ed073331d86` |
+| **macOS Intel (`x86_64`)** | [`SerumForge_1.0.0_macOS_Intel.pkg`](https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_macOS_Intel.pkg) | `3.9 MB` | `d1efda8dc3b0e52c3b85782a9a23dc0b452919a3bb99758f70f3688d62201fe1` |
+| **Windows 64-bit (`x64`)** | [`SerumForge_1.0.0_Windows_x64_Setup.exe`](https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_Windows_x64_Setup.exe) | `2.5 MB` | `8db5e810b0ed5982f2f605fb93fbba6a26f80a641539f6a7577e211c3b448fdb` |
+| **Windows ARM64 (`arm64`)** | [`SerumForge_1.0.0_Windows_ARM64_Setup.exe`](https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_Windows_ARM64_Setup.exe) | `1.9 MB` | `93849bc49e6409b4c694f6983da6c71c9ad171915fee709fc43588c22af1bfaf` |
 | **Checksums** | [`SHA256SUMS.txt`](https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SHA256SUMS.txt) | `410 B` | Verify downloads locally |
 
 ---
