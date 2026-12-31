@@ -1,0 +1,35 @@
+{
+  "product": "serumforge",
+  "releases": [
+    {
+      "line": "1.0",
+      "version": "1.0.0",
+      "display_version": "1.0.0",
+      "tag": "v1.0.0",
+      "date": "2026-12-31",
+      "is_latest": true,
+      "release_url": "https://github.com/khangbachhh/serumforge/releases/tag/v1.0.0",
+      "summary_en": "Official SerumForge v1.0.0 release: drag-and-drop any audio one-shot (or live DAW capture) to generate 5 editable .SerumPreset variants for Xfer Serum 2 v2.1.5+, 100% local C++20 DSP, Auto Tune Key -> C with original-pitch A/B preview, live Serum 2 Refine, Batch Convert, Standalone + AUv2/CLAP/VST3 across macOS (ARM64/Intel) & Windows (x64/ARM64), simplified PRO badge, and verified 7-day Trial (2 samples/day, export included).",
+      "summary_vi": "Phiên bản chính thức SerumForge v1.0.0: kéo thả file one-shot (hoặc thu trực tiếp từ DAW) tạo ngay 5 biến thể preset .SerumPreset chỉnh sửa được cho Xfer Serum 2 v2.1.5+, xử lý DSP C++20 cục bộ 100%, Auto Tune Key -> C kèm nghe A/B cao độ gốc, Refine trực tiếp qua Serum 2, Batch Convert, đủ Standalone + AUv2/CLAP/VST3 cho macOS (ARM64/Intel) & Windows (x64/ARM64), giao diện nhãn PRO gọn gàng và Trial 7 ngày (2 sample/ngày, gồm xuất file).",
+      "downloads": {
+        "macos_arm64": "https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_macOS_ARM64.pkg",
+        "macos_intel": "https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_macOS_Intel.pkg",
+        "win_x64": "https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_Windows_x64_Setup.exe",
+        "win_arm64": "https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_Windows_ARM64_Setup.exe",
+        "checksums": "https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SHA256SUMS.txt"
+      },
+      "sha256": {
+        "macos_arm64": "d1d3d1fafbbeb27824a9cd437885d306d60f4a44967fd1105ea8d8b0710da6f0",
+        "macos_intel": "3611697cbda5f3e6059b057a5eb8483757b0a4816a05abe204d182e5a026627c",
+        "win_x64": "a1077482b0621cf642e5b3f1900c82763949429ea59cacac1aab0942d7168804",
+        "win_arm64": "8cc423392de001d90e35c229ccf625e3a584d028ef4e392dc3646e0b88c7e4b4"
+      },
+      "sizes_bytes": {
+        "macos_arm64": 9423876,
+        "macos_intel": 10212185,
+        "win_x64": 3421598,
+        "win_arm64": 2593467
+      }
+    }
+  ]
+}
