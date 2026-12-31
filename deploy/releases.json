@@ -19,16 +19,16 @@
         "checksums": "https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SHA256SUMS.txt"
       },
       "sha256": {
-        "macos_arm64": "02ee936f9fae84abbed13c1fd559cb636af76bdcf065be28c191682c139e9b9e",
-        "macos_intel": "6040b5710da991d031ed98be48ab91593ba5d3cf802ed69a593639c1863f8d86",
-        "win_x64": "318d102efd9aa940d797cc41addba9a3b32f936747ee310f0f9a780df305f3f1",
-        "win_arm64": "0292ffed7d48e688529faaf250723156892a015945f1fbee49f01b41101af8b0"
+        "macos_arm64": "5f65b0e283e8a7238d5fbd3189041d8eafc03cc165085fbb2b1a3f48662acb9a",
+        "macos_intel": "dbb302d21fd2c81c2f77c18866aed931e9aa5ca1e9d3c4ae70322f643b1c0502",
+        "win_x64": "0a35bf575313e3d06c1c628f97988ebb0ddf8e5153711ff857ff396d18e1bb6c",
+        "win_arm64": "2cc66f09b0832c0be2f885db503abd5e5b07c10bd567377aa3f1759344f9af92"
       },
       "sizes_bytes": {
-        "macos_arm64": 3890063,
-        "macos_intel": 4087291,
-        "win_x64": 2631009,
-        "win_arm64": 1997178
+        "macos_arm64": 3890024,
+        "macos_intel": 4087306,
+        "win_x64": 2631154,
+        "win_arm64": 1997188
       }
     }
   ]
