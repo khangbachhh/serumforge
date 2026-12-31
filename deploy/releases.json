@@ -9,8 +9,8 @@
       "date": "2026-12-31",
       "is_latest": true,
       "release_url": "https://github.com/khangbachhh/serumforge/releases/tag/v1.0.0",
-      "summary_en": "Official SerumForge v1.0.0 standalone desktop app release: drag-and-drop any audio one-shot to generate 5 editable .SerumPreset variants for Xfer Serum 2 v2.1.5+, 100% local C++20 DSP, Auto Tune Key -> C with original-pitch A/B preview, live Serum 2 Refine, Batch Convert, lightweight standalone-only installers for macOS (ARM64/Intel) & Windows (x64/ARM64), simplified PRO badge, and verified 7-day Trial (2 samples/day, export included).",
-      "summary_vi": "Phiên bản chính thức SerumForge v1.0.0 (Standalone App độc lập): kéo thả file one-shot tạo ngay 5 biến thể preset .SerumPreset chỉnh sửa được cho Xfer Serum 2 v2.1.5+, xử lý DSP C++20 cục bộ 100%, Auto Tune Key -> C kèm nghe A/B cao độ gốc, Refine trực tiếp qua Serum 2, Batch Convert, 4 bộ cài App gọn nhẹ (2.0-4.0 MB) cho macOS (ARM64/Intel) & Windows (x64/ARM64), nhãn PRO gọn gàng và Trial 7 ngày (2 sample/ngày, gồm xuất file).",
+      "summary_en": "Official SerumForge v1.0.0 hardened standalone desktop app release: drag-and-drop any audio one-shot to generate 5 editable .SerumPreset variants for Xfer Serum 2 v2.1.5+, 100% local C++20 DSP, Auto Tune Key -> C with original-pitch A/B preview, live Serum 2 Refine, Batch Convert, full-chain TLS SPKI pinning, encrypted in-RAM UI bundle, lightweight standalone-only installers (1.9-3.9 MB) for macOS (ARM64/Intel) & Windows (x64/ARM64), simplified PRO badge, and verified 7-day Trial (2 samples/day, export included).",
+      "summary_vi": "Phiên bản chính thức SerumForge v1.0.0 (Standalone App đã hardening): kéo thả file one-shot tạo ngay 5 biến thể preset .SerumPreset chỉnh sửa được cho Xfer Serum 2 v2.1.5+, xử lý DSP C++20 cục bộ 100%, Auto Tune Key -> C kèm nghe A/B cao độ gốc, Refine trực tiếp qua Serum 2, Batch Convert, TLS SPKI Pinning, UI mã hóa trong RAM, 4 bộ cài App gọn nhẹ (1.9-3.9 MB) cho macOS (ARM64/Intel) & Windows (x64/ARM64), nhãn PRO gọn gàng và Trial 7 ngày (2 sample/ngày, gồm xuất file).",
       "downloads": {
         "macos_arm64": "https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_macOS_ARM64.pkg",
         "macos_intel": "https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_macOS_Intel.pkg",
@@ -19,16 +19,16 @@
         "checksums": "https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SHA256SUMS.txt"
       },
       "sha256": {
-        "macos_arm64": "710cf2e4d85e34956a29e1ffc4993a1c2cfa804013f9fbe370695145eec35dba",
-        "macos_intel": "51f9c08b35312ee78be3693369db86dbec04254ff497b59612de885f88452983",
-        "win_x64": "44faaf81add65581a3af74fda278c9e691b731b31d57f24d0dd894a7cd0afece",
-        "win_arm64": "2dc5bd792b57f3d0bdb2c812045f6cae98bbbf4c51abeddcb3e931e465251aa6"
+        "macos_arm64": "ad33dece00c2c8e361c1c46f7a7f23c179894245b4f1a644b11a787a107e102a",
+        "macos_intel": "67b8c15bb829af798442ab03b0dd1e748d1985877067a96609347b2abdb0af8a",
+        "win_x64": "698e1a2c519078029f0db5d6f89f8f94a3be0d780229973e70b12b346b44f278",
+        "win_arm64": "e124a444f72010b727f8d267ca9425271b082fd9de4afe74fb025a1dafd40e5e"
       },
       "sizes_bytes": {
-        "macos_arm64": 3979068,
-        "macos_intel": 4177283,
-        "win_x64": 2712074,
-        "win_arm64": 2076848
+        "macos_arm64": 3892052,
+        "macos_intel": 4089636,
+        "win_x64": 2631454,
+        "win_arm64": 1997542
       }
     }
   ]

@@ -25,7 +25,7 @@ All audio analysis, wavetable extraction, sinusoidal-transient-noise (STN) decom
 * **Live Serum 2 Refine (PRO):** Renders candidates directly through your installed **Xfer Serum 2** (AUv2 / VST3) to refine patch likeness toward the original one-shot, with `Undo Refine` and `Cancel`.
 * **Batch Convert:** Convert whole folders of one-shots (PRO) into editable `.SerumPreset` patches locally in seconds.
 * **Lightweight Standalone-Only Installers:** Ships strictly as a clean standalone desktop app (**no extra DAW plugin clutter**) for **macOS Apple Silicon (`ARM64`)**, **macOS Intel (`x86_64`)**, **Windows `x64`**, and **Windows `ARM64`**, with zero `.NET` / `VC++ Redistributable` dependency on Windows.
-* **Clean Trial & PRO Licensing:** Online-verified **7-day Trial** (`2 samples / UTC day`, **export included**) and perpetual **PRO** license with **72-hour offline grace**, `6-hour` background heartbeat + open/exit sync, and instant UI status updates (`PRO` badge, exact remaining trial days, localized denial messages).
+* **Clean Trial & PRO Licensing + Hardened Transport:** Online-verified **7-day Trial** (`2 samples / UTC day`, **export included**) and perpetual **PRO** license with **72-hour offline grace**, `6-hour` background heartbeat + open/exit sync, **full-chain TLS SPKI pinning**, and **encrypted in-RAM UI bundle** (zero loose `ui_web/` files).
 
 ---
 
@@ -38,7 +38,7 @@ All audio analysis, wavetable extraction, sinusoidal-transient-noise (STN) decom
 | **Variants per Drop** | **5 synthesis modes** simultaneously | 1 manual patch at a time | Usually 1 opaque render |
 | **Pitch & Playability** | **Auto Tune Key → C** + original-pitch A/B | Manual tuning | Often fixed root or off-key |
 | **Refinement Engine** | **Live render through real Xfer Serum 2** | Manual ear tweaking | No DAW/Serum 2 feedback loop |
-| **Footprint** | **2.0–4.0 MB standalone desktop app** | Inside Serum 2 | Browser tab upload/download |
+| **Footprint** | **1.9–3.9 MB standalone desktop app** | Inside Serum 2 | Browser tab upload/download |
 
 ---
 
@@ -46,10 +46,10 @@ All audio analysis, wavetable extraction, sinusoidal-transient-noise (STN) decom
 
 | Platform | Installer (`v1.0.0`) | Size | SHA-256 |
 |---|---|---|---|
-| **macOS Apple Silicon (`ARM64`)** | [`SerumForge_1.0.0_macOS_ARM64.pkg`](https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_macOS_ARM64.pkg) | `3.8 MB` | `710cf2e4d85e34956a29e1ffc4993a1c2cfa804013f9fbe370695145eec35dba` |
-| **macOS Intel (`x86_64`)** | [`SerumForge_1.0.0_macOS_Intel.pkg`](https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_macOS_Intel.pkg) | `4.0 MB` | `51f9c08b35312ee78be3693369db86dbec04254ff497b59612de885f88452983` |
-| **Windows 64-bit (`x64`)** | [`SerumForge_1.0.0_Windows_x64_Setup.exe`](https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_Windows_x64_Setup.exe) | `2.6 MB` | `44faaf81add65581a3af74fda278c9e691b731b31d57f24d0dd894a7cd0afece` |
-| **Windows ARM64 (`arm64`)** | [`SerumForge_1.0.0_Windows_ARM64_Setup.exe`](https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_Windows_ARM64_Setup.exe) | `2.0 MB` | `2dc5bd792b57f3d0bdb2c812045f6cae98bbbf4c51abeddcb3e931e465251aa6` |
+| **macOS Apple Silicon (`ARM64`)** | [`SerumForge_1.0.0_macOS_ARM64.pkg`](https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_macOS_ARM64.pkg) | `3.7 MB` | `ad33dece00c2c8e361c1c46f7a7f23c179894245b4f1a644b11a787a107e102a` |
+| **macOS Intel (`x86_64`)** | [`SerumForge_1.0.0_macOS_Intel.pkg`](https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_macOS_Intel.pkg) | `3.9 MB` | `67b8c15bb829af798442ab03b0dd1e748d1985877067a96609347b2abdb0af8a` |
+| **Windows 64-bit (`x64`)** | [`SerumForge_1.0.0_Windows_x64_Setup.exe`](https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_Windows_x64_Setup.exe) | `2.5 MB` | `698e1a2c519078029f0db5d6f89f8f94a3be0d780229973e70b12b346b44f278` |
+| **Windows ARM64 (`arm64`)** | [`SerumForge_1.0.0_Windows_ARM64_Setup.exe`](https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_Windows_ARM64_Setup.exe) | `1.9 MB` | `e124a444f72010b727f8d267ca9425271b082fd9de4afe74fb025a1dafd40e5e` |
 | **Checksums** | [`SHA256SUMS.txt`](https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SHA256SUMS.txt) | `410 B` | Verify downloads locally |
 
 ---
@@ -141,17 +141,17 @@ Toàn bộ quá trình phân tích, trích wavetable, tách lớp STN và xuất
 * **Auto Tune Key → C & so sánh A/B chuẩn:** Tự động căn tông về nốt **C** để đánh hợp âm ngay trên bàn phím tích hợp, đồng thời giữ nút **Preview Resynth** phát đúng cao độ gốc để so A/B trực tiếp.
 * **Refine trực tiếp qua Serum 2 (PRO):** Render đối chiếu trực tiếp qua chính **Xfer Serum 2** cài sẵn trên máy để tối ưu độ giống bản gốc, có `Undo Refine` và `Cancel`.
 * **Batch Convert:** Chuyển đổi hàng loạt thư mục sample (PRO) thành preset `.SerumPreset` cục bộ.
-* **Chỉ đóng gói App độc lập cực gọn (`2.0–4.0 MB`):** 4 bộ cài chuẩn cho macOS Apple Silicon (`ARM64`), macOS Intel (`x86_64`), Windows `x64` và Windows `ARM64` — không kèm plugin thừa, không cần `.NET` hay `VC++ Redistributable` trên Windows.
-* **Dùng thử & bản quyền PRO rõ ràng:** Bản **Trial 7 ngày** (**2 sample/ngày UTC**, **đã gồm xuất file `.SerumPreset`**, bắt buộc online) và bản **PRO vĩnh viễn** (hiển thị gọn nhãn `PRO` trong app, dùng ngoại tuyến tối đa **72 giờ**, tự check nền mỗi **6 giờ** + lúc mở/thoát app).
+* **Chỉ đóng gói App độc lập cực gọn (`1.9–3.9 MB`):** 4 bộ cài chuẩn cho macOS Apple Silicon (`ARM64`), macOS Intel (`x86_64`), Windows `x64` và Windows `ARM64` — không kèm plugin thừa, không cần `.NET` hay `VC++ Redistributable` trên Windows.
+* **Dùng thử & bản quyền PRO bảo mật cao:** Bản **Trial 7 ngày** (**2 sample/ngày UTC**, **đã gồm xuất file `.SerumPreset`**, bắt buộc online) và bản **PRO vĩnh viễn** (nhãn `PRO` gọn trong app, dùng ngoại tuyến tối đa **72 giờ**, tự check nền mỗi **6 giờ** + lúc mở/thoát app, **TLS SPKI Pinning** & **UI mã hóa trong RAM**).
 
 ### Tải xuống `v1.0.0`
 
 | Nền tảng | Bộ cài (`v1.0.0`) | Dung lượng |
 |---|---|---|
-| **macOS Apple Silicon (`ARM64`)** | [`SerumForge_1.0.0_macOS_ARM64.pkg`](https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_macOS_ARM64.pkg) | `3.8 MB` |
-| **macOS Intel (`x86_64`)** | [`SerumForge_1.0.0_macOS_Intel.pkg`](https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_macOS_Intel.pkg) | `4.0 MB` |
-| **Windows 64-bit (`x64`)** | [`SerumForge_1.0.0_Windows_x64_Setup.exe`](https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_Windows_x64_Setup.exe) | `2.6 MB` |
-| **Windows ARM64 (`arm64`)** | [`SerumForge_1.0.0_Windows_ARM64_Setup.exe`](https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_Windows_ARM64_Setup.exe) | `2.0 MB` |
+| **macOS Apple Silicon (`ARM64`)** | [`SerumForge_1.0.0_macOS_ARM64.pkg`](https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_macOS_ARM64.pkg) | `3.7 MB` |
+| **macOS Intel (`x86_64`)** | [`SerumForge_1.0.0_macOS_Intel.pkg`](https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_macOS_Intel.pkg) | `3.9 MB` |
+| **Windows 64-bit (`x64`)** | [`SerumForge_1.0.0_Windows_x64_Setup.exe`](https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_Windows_x64_Setup.exe) | `2.5 MB` |
+| **Windows ARM64 (`arm64`)** | [`SerumForge_1.0.0_Windows_ARM64_Setup.exe`](https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SerumForge_1.0.0_Windows_ARM64_Setup.exe) | `1.9 MB` |
 | **Kiểm tra SHA-256** | [`SHA256SUMS.txt`](https://github.com/khangbachhh/serumforge/releases/download/v1.0.0/SHA256SUMS.txt) | `410 B` |
 
 ### Hướng dẫn cài nhanh
